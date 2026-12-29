@@ -12,7 +12,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 QEMU="${QEMU_MSM8953:-$HOME/.local/src/qemu/build-msm8953/qemu-system-arm}"
-ROM=msm8953.bootrom.bin
+ROM=dumps/msm8953.bootrom.bin
 QFPROM=dumps/qfprom.bin
 SECS=${1:-8}
 LOG=qemu-pbl.log
